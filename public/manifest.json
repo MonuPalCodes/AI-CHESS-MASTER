@@ -1,0 +1,20 @@
+{
+  "name": "AI Chess Master — Personal AI Chess Academy",
+  "short_name": "AI Chess Master",
+  "description": "Learn Every Move. Master Every Game. A complete offline-ready personal AI chess academy powered by Stockfish WebAssembly.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070B14",
+  "theme_color": "#0B1120",
+  "orientation": "any",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
